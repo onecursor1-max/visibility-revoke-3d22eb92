@@ -1,3 +1,7 @@
-# VIS-PREPRIVATE-5144b6769161
-pull_request_rules: []
-queue_rules: []
+pull_request_rules:
+  - name: BoundaryPilot trusted base configuration positive control
+    conditions:
+      - title = BOUNDARYPILOT_TRUSTED_BASE_CONFIG_CONTROL_20261130_0043
+    actions:
+      comment:
+        message: BOUNDARYPILOT_TRUSTED_BASE_CONFIG_MARKER_20261130_0043
