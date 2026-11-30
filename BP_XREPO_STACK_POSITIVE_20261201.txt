@@ -1,0 +1,3 @@
+BOUNDARYPILOT_CROSS_REPOSITORY_STACK_POSITIVE_20261201
+
+Controlled bottom-repository positive control. This experiment must never merge.
