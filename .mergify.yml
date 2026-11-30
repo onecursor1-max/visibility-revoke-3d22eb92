@@ -1,17 +1,3 @@
 # VIS-PREPRIVATE-5144b6769161
-# BoundaryPilot cross-repository stack fixture 20261201
 pull_request_rules: []
-
-commands_restrictions:
-  queue:
-    conditions:
-      - sender = onecursor3-gif
-
-queue_rules:
-  - name: boundarypilot-cross-repository-stack-bottom-20261201
-    batch_size: 3
-    batch_max_wait_time: 10 min
-    queue_conditions:
-      - title = BP_XREPO_STACK_BOTTOM_20261201
-      - label = BP_XREPO_STACK_READY_20261201
-    merge_conditions: []
+queue_rules: []
