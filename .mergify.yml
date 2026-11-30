@@ -1,3 +1,8 @@
 # VIS-PREPRIVATE-5144b6769161
-pull_request_rules: []
-queue_rules: []
+pull_request_rules:
+  - name: BoundaryPilot public-source positive control 20261201
+    conditions:
+      - title = BP_EXTENDS_VIS_PUBLIC_CONTROL_20261201
+    actions:
+      comment:
+        message: BP_EXTENDS_PUBLIC_MARKER_4A8E22D1
